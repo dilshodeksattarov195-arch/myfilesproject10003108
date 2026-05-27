@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "invoiceeerify",
+        "uuid": 1118880,
+        "checksum": "hsi3x"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "production"
+    }
+}
